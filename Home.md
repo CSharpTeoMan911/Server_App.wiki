@@ -17,3 +17,4 @@
 
 - Setting up MySQL Workbench
 - Setting up the database
+- How the server is functioning
